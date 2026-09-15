@@ -45,7 +45,7 @@ export const Portfolio = () => {
           </GridItem>
 
           <GridItem area="work">
-            <Box bg={PROJECT_COLORS.gray} borderRadius="md" boxShadow="sm">
+            <Box bg={PROJECT_COLORS.gray} borderRadius="sm" boxShadow="sm">
               <ExperienceList />
             </Box>
           </GridItem>

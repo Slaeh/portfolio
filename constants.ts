@@ -17,9 +17,11 @@ export const WORK_EXPERIENCE_DATA = [
 ];
 
 export const PROJECT_COLORS = {
+    buttonGreen: '#65D36E',
     green: '#1ED760',
     black: '#121212',
     white: '#FFFFFF',
     gray: '#212121',
-    lightGray: '#535353'
+    lightGray: '#535353',
+    ash: '#272E40'
 }
