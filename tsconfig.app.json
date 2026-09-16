@@ -4,7 +4,7 @@
     "target": "ESNext",
     "paths": {
       "@/*": ["./src/*"],
-      "react": [ "./node_modules/@types/react" ]
+      "react": ["./node_modules/@types/react"]
     },
     "useDefineForClassFields": true,
     "lib": ["ES2022", "DOM", "DOM.Iterable"],

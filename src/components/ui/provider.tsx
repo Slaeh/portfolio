@@ -1,10 +1,7 @@
-"use client"
+"use client";
 
-import { ChakraProvider, defaultSystem } from "@chakra-ui/react"
-import {
-  ColorModeProvider,
-  type ColorModeProviderProps,
-} from "./color-mode"
+import { ChakraProvider, defaultSystem } from "@chakra-ui/react";
+import { ColorModeProvider, type ColorModeProviderProps } from "./color-mode";
 
 const system = {
   ...defaultSystem,
@@ -13,6 +10,7 @@ const system = {
     heading: "'Montserrat', sans-serif",
   },
   fontWeights: {
+    light: 200,
     normal: 400,
     medium: 500,
     semibold: 600,
@@ -24,12 +22,12 @@ const system = {
     normal: "0",
     wide: "0.04em",
   },
-}
+};
 
 export function Provider(props: ColorModeProviderProps) {
   return (
     <ChakraProvider value={system}>
       <ColorModeProvider {...props} />
     </ChakraProvider>
-  )
+  );
 }

@@ -4,11 +4,12 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "start": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
+    "format": "prettier --write .",
     "preview": "vite preview",
-     "build:watch": "vite build --watch"
+    "build:watch": "vite build --watch"
   },
   "dependencies": {
     "@chakra-ui/react": "^3.37.0",

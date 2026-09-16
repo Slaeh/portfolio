@@ -11,7 +11,7 @@ export const ButtonIcon = ({
   src,
   alt,
   size = "36px",
-  iconSize = "18px",
+  iconSize = "36px",
   ...props
 }: ButtonIconProps) => {
   return (
@@ -45,6 +45,8 @@ export const ButtonIcon = ({
         border="none"
         objectFit="contain"
         flexShrink={0}
+        cursor="pointer"
+        pointerEvents="auto"
       />
     </Box>
   );

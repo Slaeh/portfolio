@@ -8,13 +8,13 @@ import { ButtonIcon } from "../../utils/ButtonIcon";
 
 export const CardButtons = () => {
   return (
-    <HStack justify="space-between" align="center" width="100%">
-      <HStack gap={3}>
-        <ButtonIcon src={playIcon} alt="Play" size="25%" iconSize="94px" />
-        <ButtonIcon src={shuffleIcon} alt="Shuffle" size="36px" iconSize="36px" />
-        <ButtonIcon src={heartIcon} alt="Like" size="36px" iconSize="36px" />
-        <ButtonIcon src={downloadIcon} alt="Download" size="36px" iconSize="36px" />
-        <ButtonIcon src={optionsIcon} alt="Options" size="36px" iconSize="36px" />
+    <HStack align="center" width="100%">
+      <HStack>
+        <ButtonIcon src={playIcon} alt="Play" size="72px" iconSize="72px" />
+        <ButtonIcon src={shuffleIcon} alt="Shuffle" />
+        <ButtonIcon src={heartIcon} alt="Like" />
+        <ButtonIcon src={downloadIcon} alt="Download" />
+        <ButtonIcon src={optionsIcon} alt="Options" />
       </HStack>
     </HStack>
   );
