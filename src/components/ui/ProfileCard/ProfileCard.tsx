@@ -18,7 +18,8 @@ export const ProfileCard = () => {
             alt="Github"
             size="40px"
             iconSize="40px"
-            bg={PROJECT_COLORS.gray}
+            bg={PROJECT_COLORS.white}
+            border={"none"}
           />
         </WrapItem>
         <WrapItem>
@@ -27,7 +28,7 @@ export const ProfileCard = () => {
             alt="LinkedIn"
             size="40px"
             iconSize="40px"
-            bg={PROJECT_COLORS.gray}
+            bg={PROJECT_COLORS.white}
           />
         </WrapItem>
       </Wrap>

@@ -27,4 +27,5 @@ export const PROJECT_COLORS = {
   ash: "#272E40",
   hoverGray: "#7c7c7c",
   someGray: "#A8A8A9",
+  grayLight: "#1F1F1F",
 };

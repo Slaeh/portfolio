@@ -47,7 +47,7 @@ export const ExperienceList = () => {
                 gap={4}
                 borderRadius="sm"
                 transition="background-color 0.15s ease, transform 0.08s ease"
-                _hover={{ bg: PROJECT_COLORS.hoverGray }}
+                _hover={{ bg: PROJECT_COLORS.grayLight }}
                 p={4}
               >
                 <Text

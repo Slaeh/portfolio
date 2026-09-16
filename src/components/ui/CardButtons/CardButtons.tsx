@@ -8,7 +8,7 @@ import { ButtonIcon } from "../../utils/ButtonIcon";
 
 export const CardButtons = () => {
   return (
-    <HStack align="center" width="100%">
+    <HStack align="center" width="100%" py={1} px={1}>
       <HStack>
         <ButtonIcon src={playIcon} alt="Play" size="72px" iconSize="72px" />
         <ButtonIcon src={shuffleIcon} alt="Shuffle" />
