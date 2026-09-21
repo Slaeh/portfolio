@@ -3,7 +3,7 @@ import { TOP_ARTIST_DATA } from "../constants";
 
 export const TopArtistsCard = () => {
   return (
-    <SimpleGrid columns={{ base: 1, sm: 2 }} gap={{ base: 5, md: 6 }}>
+    <SimpleGrid columns={{ base: 1, sm: 2, xl: 3 }} gap={{ base: 5, md: 6 }}>
       {TOP_ARTIST_DATA.map((artist) => (
         <Box key={artist.name} textAlign="center">
           <Link
@@ -23,8 +23,8 @@ export const TopArtistsCard = () => {
                 base: "180px",
                 sm: "200px",
                 md: "220px",
-                lg: "240px",
-                xl: "260px",
+                lg: "220px",
+                xl: "210px",
               }}
               objectFit="cover"
               borderRadius="full"

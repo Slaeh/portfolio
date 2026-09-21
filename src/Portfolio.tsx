@@ -12,7 +12,7 @@ export const Portfolio = () => {
         p={{ base: 4, md: 8, lg: 10, xl: 8 }}
         minH="100vh"
         display="flex"
-        alignItems="center"
+        alignItems="flex-start"
         justifyContent="center"
         bg={PROJECT_COLORS.background}
       >
@@ -34,8 +34,9 @@ export const Portfolio = () => {
             <Box
               bg={PROJECT_COLORS.black}
               p={{ base: 5, md: 7, lg: 8 }}
-              borderRadius="md"
-              boxShadow="sm"
+              border="1px solid"
+              borderColor={PROJECT_COLORS.grayLight}
+              borderRadius="lg"
             >
               <ProfileCard />
             </Box>
@@ -44,31 +45,52 @@ export const Portfolio = () => {
             </Box>
             <Box
               mt={{ base: 5, lg: 8 }}
-              bg={PROJECT_COLORS.gray}
+              bg={PROJECT_COLORS.black}
               p={{ base: 5, lg: 6 }}
-              borderRadius="md"
-              boxShadow="sm"
+              border="1px solid"
+              borderColor={PROJECT_COLORS.grayLight}
+              borderRadius="lg"
             >
-              <Heading size="xs">Featured Project</Heading>
-              <Text fontSize="sm" mt={2}>
+              <Text
+                fontSize="xs"
+                color={PROJECT_COLORS.green}
+                fontWeight="bold"
+                letterSpacing="0.12em"
+                textTransform="uppercase"
+              >
+                Selected work
+              </Text>
+              <Heading size="md" mt={2}>
+                Featured Project
+              </Heading>
+              <Text fontSize="sm" color={PROJECT_COLORS.lightGray} mt={2}>
                 A short summary of a project with links and highlights.
               </Text>
             </Box>
           </GridItem>
 
           <GridItem area="work">
-            <Box bg={PROJECT_COLORS.black} borderRadius="sm" boxShadow="sm">
+            <Box
+              bg={PROJECT_COLORS.black}
+              border="1px solid"
+              borderColor={PROJECT_COLORS.grayLight}
+              borderRadius="lg"
+              overflow="hidden"
+            >
               <ExperienceList />
             </Box>
             <Box
               mt={{ base: 5, lg: 8 }}
               bg={PROJECT_COLORS.black}
               p={{ base: 5, md: 6, lg: 8 }}
-              borderRadius="md"
-              boxShadow="sm"
+              border="1px solid"
+              borderColor={PROJECT_COLORS.grayLight}
+              borderRadius="lg"
             >
-              <Heading size="xl">My Top Artists</Heading>
-              <Box mt={4}>
+              <Heading size="lg" mb={4}>
+                My Top Artists
+              </Heading>
+              <Box>
                 <TopArtistsCard />
               </Box>
             </Box>
