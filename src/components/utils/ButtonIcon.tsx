@@ -5,6 +5,9 @@ type ButtonIconProps = BoxProps & {
   alt: string;
   size?: string;
   iconSize?: string;
+  iconFilter?: string;
+  iconHoverFilter?: string;
+  href?: string;
 };
 
 export const ButtonIcon = ({
@@ -12,11 +15,20 @@ export const ButtonIcon = ({
   alt,
   size = "36px",
   iconSize = "36px",
+  iconFilter,
+  iconHoverFilter,
+  href,
   ...props
 }: ButtonIconProps) => {
+  const isLink = Boolean(href);
+  const elementTag = isLink ? "a" : "button";
+
   return (
     <Box
-      as="button"
+      as={elementTag as any}
+      {...(isLink
+        ? { href, target: "_blank", rel: "noreferrer" }
+        : { type: "button" })}
       width={size}
       height={size}
       minWidth={size}
@@ -47,6 +59,9 @@ export const ButtonIcon = ({
         flexShrink={0}
         cursor="pointer"
         pointerEvents="auto"
+        filter={iconFilter}
+        transition="filter 0.2s ease"
+        _hover={{ filter: iconHoverFilter }}
       />
     </Box>
   );

@@ -1,4 +1,12 @@
-import { Heading, Link, Text, VStack, Wrap, WrapItem } from "@chakra-ui/react";
+import {
+  Heading,
+  Image,
+  Link,
+  Text,
+  VStack,
+  Wrap,
+  WrapItem,
+} from "@chakra-ui/react";
 import { ButtonIcon } from "@/components/utils/ButtonIcon";
 import meImg from "../../../assets/me.png";
 import github from "../../../assets/github.svg";
@@ -8,14 +16,20 @@ import { PROJECT_COLORS } from "../../../../constants";
 export const ProfileCard = () => {
   return (
     <VStack align="flex-start" gap="4">
-      <img alt="Harjit Liyal" width="100%" src={meImg} />
+      <Image
+        alt="Harjit Liyal"
+        width="100%"
+        src={meImg}
+        borderRadius="lg"
+        boxShadow={`0 0 24px ${PROJECT_COLORS.green}66`}
+      />
       <Heading size="md">Hi, I'm Harjit.</Heading>
       <Text>
         I'm a software engineer based in NYC who enjoys creating and maintaining
         end-to-end applicant experiences.
       </Text>
       <Text>
-        I'm currently at American Express, where I work on Personal{" "}
+        I'm currently at American Express, where I work on the Personal{" "}
         <Link
           href="https://www.americanexpress.com/en-us/banking/checking-account/?eep=80079"
           target="_blank"
@@ -33,19 +47,26 @@ export const ProfileCard = () => {
         >
           Savings
         </Link>{" "}
-        forms, building reusable UI patterns and component-driven experiences
-        with a focus on accessibility, scalability, and automated testing.
+        application forms, building reusable UI patterns and component-driven
+        experiences with a focus on accessibility, scalability, and automated
+        testing.
       </Text>
       <Text>Let's connect and build something great together!</Text>
-      <Wrap gap="2" align="center" justify="flex-start" width="100%">
+      <Wrap gap="3" align="center" justify="flex-start" width="100%">
         <WrapItem>
           <ButtonIcon
             src={github}
-            alt="Github"
+            alt="GitHub"
             size="40px"
             iconSize="40px"
-            bg={PROJECT_COLORS.white}
+            bg="transparent"
             border={"none"}
+            iconFilter="invert(1)"
+            iconHoverFilter="brightness(0) saturate(100%) invert(72%) sepia(54%) saturate(667%) hue-rotate(78deg) brightness(91%) contrast(88%)"
+            _hover={{
+              bg: "transparent",
+            }}
+            href="https://github.com/Slaeh"
           />
         </WrapItem>
         <WrapItem>
@@ -55,6 +76,10 @@ export const ProfileCard = () => {
             size="40px"
             iconSize="40px"
             bg={PROJECT_COLORS.white}
+            _hover={{
+              bg: PROJECT_COLORS.green,
+            }}
+            href="https://www.linkedin.com/in/harjitliyal/"
           />
         </WrapItem>
       </Wrap>

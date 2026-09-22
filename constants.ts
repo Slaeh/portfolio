@@ -1,3 +1,15 @@
+export const PROJECT_COLORS = {
+  background: "#000000",
+  green: "#1ED760",
+  black: "#121212",
+  white: "#FFFFFF",
+  gray: "#292929",
+  lightGray: "#B3B3B3",
+  ash: "#272E40",
+  hoverGray: "#7c7c7c",
+  grayLight: "#1F1F1F",
+};
+
 export const WORK_EXPERIENCE_DATA = [
   {
     company: "American Express",
@@ -43,22 +55,21 @@ export const TOP_ARTIST_DATA = [
     link: "https://open.spotify.com/artist/1KJ5ZZBncdHtz60i3fiQYu",
   },
   {
-    name: "Starkids",
+    name: "STARKIDS",
     src: "https://i.scdn.co/image/ab6761670000ecd48815505b24ff9e4b6b5f2a40",
     link: "https://open.spotify.com/artist/4QMLZWebJZrhxGZsvctR4x",
   },
 ];
 
-export const PROJECT_COLORS = {
-  background: "#000000",
-  buttonGreen: "#65D36E",
-  green: "#1ED760",
-  black: "#121212",
-  white: "#FFFFFF",
-  gray: "#292929",
-  lightGray: "#B3B3B3",
-  ash: "#272E40",
-  hoverGray: "#7c7c7c",
-  someGray: "#A8A8A9",
-  grayLight: "#1F1F1F",
-};
+export const TOP_GAMES_DATA = [
+  {
+    name: "Clair Obscur: Expedition 33",
+    appId: 1903340,
+    src: "https://store.steampowered.com/app/1903340/Clair_Obscur_Expedition_33/",
+  },
+  {
+    name: "Persona 3 Reload",
+    appId: 2161700,
+    src: "https://store.steampowered.com/app/2161700/Persona_3_Reload/",
+  },
+];

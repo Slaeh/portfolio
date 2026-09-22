@@ -1,9 +1,10 @@
-import { Box, Grid, GridItem, Heading, Text } from "@chakra-ui/react";
+import { Box, Grid, GridItem, Heading } from "@chakra-ui/react";
 import { ExperienceList } from "./components/ui/ExperienceList/ExperienceList";
 import { ProfileCard } from "./components/ui/ProfileCard/ProfileCard";
 import { PROJECT_COLORS } from "../constants";
 import { TopArtistsCard } from "./TopArtistsCard";
 import { SpotifySongCard } from "./SpotifySongCard";
+import { FavoriteGames } from "./FavoriteGames";
 
 export const Portfolio = () => {
   return (
@@ -11,17 +12,14 @@ export const Portfolio = () => {
       <Box
         p={{ base: 4, md: 8, lg: 10, xl: 8 }}
         minH="100vh"
-        display="flex"
-        alignItems="flex-start"
-        justifyContent="center"
         bg={PROJECT_COLORS.background}
       >
         <Grid
           maxW="1600px"
           mx="auto"
           templateAreas={{
-            base: `"pic" "work"`,
-            lg: `"pic work"`,
+            base: `"pic" "work" "extras"`,
+            lg: `"pic work" "extras work"`,
           }}
           gridTemplateColumns={{
             base: "1fr",
@@ -37,35 +35,9 @@ export const Portfolio = () => {
               border="1px solid"
               borderColor={PROJECT_COLORS.grayLight}
               borderRadius="lg"
+              boxShadow={`0 14px 34px ${PROJECT_COLORS.background}99, 0 0 0 1px ${PROJECT_COLORS.green}12`}
             >
               <ProfileCard />
-            </Box>
-            <Box mt={{ base: 5, lg: 8 }}>
-              <SpotifySongCard />
-            </Box>
-            <Box
-              mt={{ base: 5, lg: 8 }}
-              bg={PROJECT_COLORS.black}
-              p={{ base: 5, lg: 6 }}
-              border="1px solid"
-              borderColor={PROJECT_COLORS.grayLight}
-              borderRadius="lg"
-            >
-              <Text
-                fontSize="xs"
-                color={PROJECT_COLORS.green}
-                fontWeight="bold"
-                letterSpacing="0.12em"
-                textTransform="uppercase"
-              >
-                Selected work
-              </Text>
-              <Heading size="md" mt={2}>
-                Featured Project
-              </Heading>
-              <Text fontSize="sm" color={PROJECT_COLORS.lightGray} mt={2}>
-                A short summary of a project with links and highlights.
-              </Text>
             </Box>
           </GridItem>
 
@@ -75,6 +47,7 @@ export const Portfolio = () => {
               border="1px solid"
               borderColor={PROJECT_COLORS.grayLight}
               borderRadius="lg"
+              boxShadow={`0 14px 34px ${PROJECT_COLORS.background}99, 0 0 0 1px ${PROJECT_COLORS.green}12`}
               overflow="hidden"
             >
               <ExperienceList />
@@ -93,6 +66,23 @@ export const Portfolio = () => {
               <Box>
                 <TopArtistsCard />
               </Box>
+            </Box>
+          </GridItem>
+
+          <GridItem area="extras">
+            <Box mt={{ base: 0, lg: 0 }}>
+              <SpotifySongCard />
+            </Box>
+            <Box
+              mt={{ base: 5, lg: 8 }}
+              bg={PROJECT_COLORS.black}
+              p={{ base: 5, lg: 6 }}
+              border="1px solid"
+              borderColor={PROJECT_COLORS.grayLight}
+              borderRadius="lg"
+              boxShadow={`0 14px 34px ${PROJECT_COLORS.background}99, 0 0 0 1px ${PROJECT_COLORS.green}12`}
+            >
+              <FavoriteGames />
             </Box>
           </GridItem>
         </Grid>

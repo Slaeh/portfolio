@@ -11,6 +11,11 @@ export const ExperienceList = () => {
     setIsPlaying((currentlyPlaying) => !currentlyPlaying);
   };
 
+  const handleExperienceClick = (index: number) => {
+    setSelectedIndex(index);
+    setIsPlaying(true);
+  };
+
   return (
     <Box>
       <Box bg={PROJECT_COLORS.gray} px={5} py={5}>
@@ -60,7 +65,7 @@ export const ExperienceList = () => {
                 _hover={{ bg: PROJECT_COLORS.grayLight }}
                 p={4}
                 cursor="pointer"
-                onClick={() => setSelectedIndex(index)}
+                onClick={() => handleExperienceClick(index)}
               >
                 <Text
                   minW="2.25rem"
