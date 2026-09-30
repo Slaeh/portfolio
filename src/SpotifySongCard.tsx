@@ -5,7 +5,6 @@ export const SpotifySongCard = () => {
     <Box overflow="hidden" bg="#121212" borderRadius="12px" lineHeight="0">
       <iframe
         title="Spotify song player"
-        aria-label="Spotify song player"
         src="https://open.spotify.com/embed/track/0EeOf7vFKG9BQeyX0XdkGE?utm_source=generator&si=5405220ec88e46d3"
         width="100%"
         height="152"

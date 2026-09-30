@@ -8,7 +8,6 @@ import { FavoriteGames } from "./FavoriteGames";
 
 export const Portfolio = () => {
   return (
-    <>
       <Box
         p={{ base: 4, md: 8, lg: 10, xl: 8 }}
         minH="100vh"
@@ -63,16 +62,12 @@ export const Portfolio = () => {
               <Heading size="lg" mb={4}>
                 My Top Artists
               </Heading>
-              <Box>
-                <TopArtistsCard />
-              </Box>
+              <TopArtistsCard />
             </Box>
           </GridItem>
 
           <GridItem area="extras">
-            <Box mt={{ base: 0, lg: 0 }}>
-              <SpotifySongCard />
-            </Box>
+            <SpotifySongCard />
             <Box
               mt={{ base: 5, lg: 8 }}
               bg={PROJECT_COLORS.black}
@@ -87,6 +82,5 @@ export const Portfolio = () => {
           </GridItem>
         </Grid>
       </Box>
-    </>
   );
 };

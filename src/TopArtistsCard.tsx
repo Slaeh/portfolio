@@ -1,6 +1,5 @@
 import { Box, Image, Link, SimpleGrid, Text } from "@chakra-ui/react";
-import { TOP_ARTIST_DATA } from "../constants";
-import { PROJECT_COLORS } from "../constants";
+import { PROJECT_COLORS, TOP_ARTIST_DATA } from "../constants";
 
 export const TopArtistsCard = () => {
   return (
