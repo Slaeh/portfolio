@@ -21,11 +21,11 @@ export const ButtonIcon = ({
   ...props
 }: ButtonIconProps) => {
   const isLink = Boolean(href);
-  const elementTag = isLink ? "a" : "button";
+  const elementTag: "a" | "button" = isLink ? "a" : "button";
 
   return (
     <Box
-      as={elementTag as any}
+      as={elementTag}
       {...(isLink
         ? { href, target: "_blank", rel: "noreferrer" }
         : { type: "button" })}
@@ -51,6 +51,7 @@ export const ButtonIcon = ({
       <Image
         src={src}
         alt={alt}
+        draggable={false}
         width={iconSize}
         height={iconSize}
         display="block"

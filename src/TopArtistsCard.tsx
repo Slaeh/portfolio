@@ -1,10 +1,10 @@
 import { Box, Image, Link, SimpleGrid, Text } from "@chakra-ui/react";
-import { PROJECT_COLORS, TOP_ARTIST_DATA } from "../constants";
+import { COLORS, TOP_ARTISTS } from "../constants";
 
 export const TopArtistsCard = () => {
   return (
     <SimpleGrid columns={{ base: 1, sm: 2, xl: 3 }} gap={{ base: 5, md: 6 }}>
-      {TOP_ARTIST_DATA.map((artist) => (
+      {TOP_ARTISTS.map((artist) => (
         <Box
           key={artist.name}
           role="group"
@@ -14,9 +14,9 @@ export const TopArtistsCard = () => {
           boxShadow="0 8px 18px rgba(0, 0, 0, 0.16)"
           transition="background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease"
           _hover={{
-            bg: "#1f1f1f",
+            bg: COLORS.surfaceHover,
             transform: "translateY(-3px)",
-            boxShadow: `0 12px 24px ${PROJECT_COLORS.green}33`,
+            boxShadow: `0 12px 24px ${COLORS.accent}33`,
           }}
         >
           <Link
@@ -32,6 +32,7 @@ export const TopArtistsCard = () => {
               <Image
                 src={artist.src}
                 alt={artist.name}
+                draggable={false}
                 boxSize={{
                   base: "180px",
                   sm: "200px",
@@ -49,8 +50,7 @@ export const TopArtistsCard = () => {
           <Text
             mt={3}
             fontSize="lg"
-            color="white"
-            fontWeight="normal"
+            color={COLORS.textPrimary}
             lineHeight="1.2"
             px={1}
           >

@@ -1,4 +1,5 @@
 import {
+  Box,
   Heading,
   Image,
   Link,
@@ -8,22 +9,39 @@ import {
   WrapItem,
 } from "@chakra-ui/react";
 import { ButtonIcon } from "@/components/utils/ButtonIcon";
-import meImg from "../../../assets/me.png";
+import me from "../../../assets/me.jpeg";
 import github from "../../../assets/github.svg";
 import linkedin from "../../../assets/linkedin.svg";
-import { PROJECT_COLORS } from "../../../../constants";
+import { COLORS } from "../../../../constants";
 
 export const ProfileCard = () => {
   return (
     <VStack align="flex-start" gap="4">
-      <Image
-        alt="Harjit Liyal"
+      <Box
         width="100%"
-        src={meImg}
+        overflow="hidden"
         borderRadius="lg"
-        boxShadow={`0 0 24px ${PROJECT_COLORS.green}66`}
-      />
-      <Heading size="md">Hi, I'm Harjit.</Heading>
+        boxShadow="0 8px 18px rgba(0, 0, 0, 0.16)"
+        transition="transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease"
+        border="1px solid transparent"
+        _hover={{
+          transform: "translateY(-3px)",
+          borderColor: `${COLORS.accent}99`,
+          boxShadow: `0 12px 24px ${COLORS.accent}33`,
+        }}
+      >
+        <Image
+          alt="Harjit Liyal"
+          src={me}
+          width="100%"
+          height="auto"
+          display="block"
+          draggable={false}
+        />
+      </Box>
+      <Heading size="md" color={COLORS.textPrimary}>
+        Hi, I'm Harjit.
+      </Heading>
       <Text>
         I'm a software engineer based in NYC who enjoys creating and maintaining
         end-to-end applicant experiences.
@@ -34,7 +52,7 @@ export const ProfileCard = () => {
           href="https://www.americanexpress.com/en-us/banking/checking-account/?eep=80079"
           target="_blank"
           rel="noreferrer"
-          color={PROJECT_COLORS.green}
+          color={COLORS.accent}
         >
           Checking
         </Link>{" "}
@@ -43,7 +61,7 @@ export const ProfileCard = () => {
           href="https://www.americanexpress.com/en-us/banking/personal/savings/apply/psa-begin?product=highYieldSavings&intlink=us-en-hp-product2-personal-all-hysa%2Cus-acq-consumer-banking-HYSA-openanaccount-hero&eep=81036&extlink=SEARCH-US-CPS-2025-A0000HXFXT%3D19745443878_152275927091_kwd-1635146324307_807507061169"
           target="_blank"
           rel="noreferrer"
-          color={PROJECT_COLORS.green}
+          color={COLORS.accent}
         >
           Savings
         </Link>{" "}
@@ -60,7 +78,6 @@ export const ProfileCard = () => {
             size="40px"
             iconSize="40px"
             bg="transparent"
-            border={"none"}
             iconFilter="invert(1)"
             iconHoverFilter="brightness(0) saturate(100%) invert(72%) sepia(54%) saturate(667%) hue-rotate(78deg) brightness(91%) contrast(88%)"
             _hover={{
@@ -75,9 +92,9 @@ export const ProfileCard = () => {
             alt="LinkedIn"
             size="40px"
             iconSize="40px"
-            bg={PROJECT_COLORS.white}
+            bg={COLORS.textPrimary}
             _hover={{
-              bg: PROJECT_COLORS.green,
+              bg: COLORS.accent,
             }}
             href="https://www.linkedin.com/in/harjitliyal/"
           />

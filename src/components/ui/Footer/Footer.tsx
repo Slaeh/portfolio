@@ -1,12 +1,12 @@
 import { Text } from "@chakra-ui/react";
-import { PROJECT_COLORS } from "../../../../constants";
+import { COLORS } from "../../../../constants";
 
 export const Footer = () => {
   return (
     <footer
       style={{
         width: "100%",
-        backgroundColor: PROJECT_COLORS.background,
+        backgroundColor: COLORS.pageBackground,
         padding: "1rem 0",
       }}
     >
@@ -15,7 +15,7 @@ export const Footer = () => {
         mx="auto"
         textAlign="center"
         fontSize="xs"
-        color={PROJECT_COLORS.white}
+        color={COLORS.textPrimary}
       >
         Built by Harjit Liyal · © {new Date().getFullYear()}
       </Text>

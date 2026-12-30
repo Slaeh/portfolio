@@ -1,7 +1,7 @@
 "use client";
 
 import { ChakraProvider, defaultSystem } from "@chakra-ui/react";
-import { ColorModeProvider, type ColorModeProviderProps } from "./color-mode";
+import type { PropsWithChildren } from "react";
 
 const system = {
   ...defaultSystem,
@@ -24,10 +24,6 @@ const system = {
   },
 };
 
-export function Provider(props: ColorModeProviderProps) {
-  return (
-    <ChakraProvider value={system}>
-      <ColorModeProvider {...props} />
-    </ChakraProvider>
-  );
+export function Provider({ children }: PropsWithChildren) {
+  return <ChakraProvider value={system}>{children}</ChakraProvider>;
 }

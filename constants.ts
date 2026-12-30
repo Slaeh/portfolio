@@ -1,16 +1,16 @@
-export const PROJECT_COLORS = {
-  background: "#000000",
-  green: "#1ED760",
-  black: "#121212",
-  white: "#FFFFFF",
-  gray: "#292929",
-  lightGray: "#B3B3B3",
-  ash: "#272E40",
-  hoverGray: "#7c7c7c",
-  grayLight: "#1F1F1F",
+export const COLORS = {
+  pageBackground: "#000000",
+  accent: "#1ED760",
+  surface: "#121212",
+  textPrimary: "#FFFFFF",
+  sectionHeader: "#292929",
+  textSecondary: "#B3B3B3",
+  divider: "#272E40",
+  textMuted: "#7c7c7c",
+  surfaceHover: "#1F1F1F",
 };
 
-export const WORK_EXPERIENCE_DATA = [
+export const WORK_EXPERIENCE = [
   {
     company: "American Express",
     position: "Software Engineer",
@@ -28,7 +28,7 @@ export const WORK_EXPERIENCE_DATA = [
   },
 ];
 
-export const TOP_ARTIST_DATA = [
+export const TOP_ARTISTS = [
   {
     name: "Bladee",
     src: "https://i.scdn.co/image/ab676161000051743c4ebaf1561b2ab468cca261",
@@ -61,7 +61,7 @@ export const TOP_ARTIST_DATA = [
   },
 ];
 
-export const TOP_GAMES_DATA = [
+export const TOP_GAMES = [
   {
     name: "Clair Obscur: Expedition 33",
     appId: 1903340,
